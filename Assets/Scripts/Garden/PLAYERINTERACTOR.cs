@@ -1,26 +1,45 @@
 using UnityEngine;
-using UnityEngine.UI;
 
 public class PLAYERINTERACTOR : MonoBehaviour
 {
     [Tooltip("이 거리 안의 대상과 상호작용 가능")]
     public float range = 1.5f;
 
-    [Header("안내 문구 (선택)")]
-    public GameObject promptRoot;     // 안내 패널
-    public Text promptText;           // "[E] 화분" 이 표시될 글자
-
     INTERACTABLE current;
+    readonly Collider2D[] hits = new Collider2D[16];
 
-    void Start()
+    void Update()
     {
-        if (promptRoot != null) promptRoot.SetActive(false);
+        // 팝업(소지품, 교환, 정산 등)이 열려 있으면 상호작용 중지
+        if (UIManager.Instance.IsAnyPopupOpen)
+        {
+            current = null;
+            INTERACTHINT.HideIfExists();
+            return;
+        }
+
+        current = FindNearest();
+
+        if (current == null)
+        {
+            INTERACTHINT.HideIfExists();
+            return;
+        }
+
+        // 가까운 대상 머리 위에 표시. 화분처럼 상태에 따라 바뀌는 문구도 매 프레임 갱신됨
+        INTERACTHINT.Instance.Show(current.transform, "[E]  " + current.GetPrompt());
+
+        if (GARDENINPUT.InteractPressed) current.Interact();
     }
 
-    readonly Collider2D[] hits = new Collider2D[16];   // 클래스 필드로 추가
+    void OnDisable()
+    {
+        INTERACTHINT.HideIfExists();
+    }
 
     INTERACTABLE FindNearest()
     {
+        // 트리거 콜라이더도 포함해서 찾음
         ContactFilter2D filter = new ContactFilter2D();
         filter.NoFilter();
         filter.useTriggers = true;
@@ -40,33 +59,10 @@ public class PLAYERINTERACTOR : MonoBehaviour
         }
         return best;
     }
-  
-    void SetCurrent(INTERACTABLE it)
-    {
-        if (it == current) return;
-        current = it;
-
-        if (promptRoot != null) promptRoot.SetActive(it != null);
-        if (promptText != null && it != null) promptText.text = "[E]  " + it.promptName;
-
-    }
 
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(transform.position, range);
-    }
-    void Update()
-    {
-        // 소지품이 열려 있으면 상호작용 중지
-        if (UIManager.Instance.IsAnyPopupOpen)
-        {
-            SetCurrent(null);
-            return;
-        }
-        SetCurrent(FindNearest());
-
-        if (current != null && GameInput.InteractDown)
-            current.Interact();
     }
 }
