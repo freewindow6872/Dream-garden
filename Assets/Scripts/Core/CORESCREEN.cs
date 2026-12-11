@@ -73,16 +73,7 @@ public class CORESCREEN : MonoBehaviour
         }
     }
 
-    void Update()
-    {
-        if (!IsOpen) return;
-
-        if (GARDENINPUT.CancelPressed)
-        {
-            if (bundleScreen.activeSelf) ShowMap();      // B에서는 한 단계 뒤로
-            else Close();
-        }
-    }
+ 
 
     // ---------- 열기 / 닫기 ----------
     public void Open()
@@ -109,7 +100,7 @@ public class CORESCREEN : MonoBehaviour
         mapScreen.SetActive(true);
         bundleScreen.SetActive(false);
 
-        if (trade != null) trade.Rebuild();
+       // if (trade != null) trade.Rebuild();
 
         if (nodes != null)
             foreach (STAGENODE n in nodes)
@@ -257,16 +248,7 @@ public class CORESCREEN : MonoBehaviour
         }
     }
 
-    // ---------- 테스트용 (Play 중 컴포넌트 ⋮ 메뉴) ----------
-    [ContextMenu("TEST 톱니바퀴 +50")]
-    void TestAddGears()
-    {
-        INVENTORY.Data.gears += 50;
-        INVENTORY.Save();
-        if (!IsOpen) return;
-        if (current != null) RefreshBundle("");
-        else if (trade != null) trade.Rebuild();
-    }
+
 
     [ContextMenu("TEST 번들 재료 지급")]
     void TestGrantMaterials()

@@ -34,7 +34,7 @@ public class TUTORIALRESULT : MonoBehaviour
     {
         // Enter, Space로도 확인 (표시 직후 실수로 넘어가지 않게 잠깐 대기)
         if (applied || Time.unscaledTime - shownAt < 0.5f) return;
-        if (MAPINPUT.ConfirmKey) OnConfirm();
+       
     }
 
     void OnConfirm()

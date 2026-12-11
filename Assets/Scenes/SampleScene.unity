@@ -1361,7 +1361,7 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: -0.00694444444}
+  m_Offset: {x: 0, y: -0.0069444445}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1801,7 +1801,7 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: -0.00862068966}
+  m_Offset: {x: 0, y: -0.00862069}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3670,6 +3670,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b70af594109b4a4992959275561e4c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  goalSize: {x: 1, y: 1}
+  quickRestartKey: 114
+  enemyObjective: {fileID: 0}
+  continueScene: 
+  clearTitle: STAGE CLEAR
 --- !u!61 &1955700187
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4019,6 +4024,7 @@ MonoBehaviour:
   confirmButton: {fileID: 1171052145}
   gardenSceneName: GARDEN
   database: {fileID: 11400000, guid: 9a8fe0045a36efc4ba4dece62d0e3f03, type: 2}
+  clearGearReward: 0
 --- !u!4 &2030744707
 Transform:
   m_ObjectHideFlags: 0
@@ -4131,7 +4137,7 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: -0.0416666667}
+  m_Offset: {x: 0, y: -0.041666668}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
