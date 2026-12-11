@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/GAMETITLE.unity
     guid: ade7bf12b545c514da9ee3d43c603e52
   - enabled: 1
+    path: Assets/Scenes/TUTORIAL.unity
+    guid: ae03686bb798b5a4c87f50b8069fa67c
+  - enabled: 1
     path: Assets/Scenes/STAGESELECT.unity
     guid: 41f9a850d5c0a084ba34e34e70cf5c22
   - enabled: 1

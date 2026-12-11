@@ -16,6 +16,7 @@ public class INVENTORYSAVE
 {
     public int gears;
     public int clearCount;                                       // 누적 클리어 횟수
+    public bool tutorialDone;            // 튜토리얼 완료 및 보상 수령 여부
     public List<string> itemNames = new List<string>();          // 쌓이는 아이템 (이름 반복 = 개수)
     public List<string> unlockedNames = new List<string>();      // 해금된 식물/동물
     public List<POTSTATE> pots = new List<POTSTATE>();           // 화분 상태

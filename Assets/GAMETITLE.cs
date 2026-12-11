@@ -9,7 +9,7 @@ public class GAMETITLE : MonoBehaviour
 public Button continueButton2;
     public void OnNewGame()
     {
-        SceneManager.LoadScene("GARDEN"); 
+        SceneManager.LoadScene("TUTORIAL"); 
     }
 
     public void OnContinue()
