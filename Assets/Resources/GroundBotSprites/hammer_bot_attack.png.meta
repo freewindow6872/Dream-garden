@@ -1,0 +1,220 @@
+fileFormatVersion: 2
+guid: bc90cedd0fae42e48e19d81db4c7e105
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300200
+    second: hammer_bot_attack_0
+  - first:
+      213: 21300202
+    second: hammer_bot_attack_1
+  - first:
+      213: 21300204
+    second: hammer_bot_attack_2
+  - first:
+      213: 21300206
+    second: hammer_bot_attack_3
+  - first:
+      213: 21300208
+    second: hammer_bot_attack_4
+  - first:
+      213: 21300210
+    second: hammer_bot_attack_5
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  textureFormat: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 480
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hammer_bot_attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1eff10e73134e46bb5d68b4634ffb99
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_attack_1
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fe7e8bba0a42c0a1c963c649d21704
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_attack_2
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba840c0227e41288c90b4f6f628cf36
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_attack_3
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aef4166b4c4425a805320813fdf36f
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_attack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ede967628a42989e61e70c98b376a3
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765916ff08f24fd2a5b5f124793c51db
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      hammer_bot_attack_0: 21300200
+      hammer_bot_attack_1: 21300202
+      hammer_bot_attack_2: 21300204
+      hammer_bot_attack_3: 21300206
+      hammer_bot_attack_4: 21300208
+      hammer_bot_attack_5: 21300210

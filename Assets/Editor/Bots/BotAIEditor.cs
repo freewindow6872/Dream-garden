@@ -46,6 +46,12 @@ public class BotAIEditor : Editor
                         "fencingLungeDistance");
                     break;
 
+                case BotAI.BotType.HammerBot:
+                    DrawProps("meleeDamage", "meleeKnockback", "hammerStrikeOffset",
+                        "hammerStrikeSize", "hammerWalkDuration", "hammerIdleDuration", "hammerReadyDuration",
+                        "hammerAttackDuration");
+                    break;
+
                 case BotAI.BotType.Sniper:
                     DrawProps(
                         "sniperRange", "sniperDamage", "sniperLaserLength",

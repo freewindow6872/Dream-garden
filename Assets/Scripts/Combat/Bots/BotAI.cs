@@ -2,12 +2,13 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// 5종의 적 봇 AI 통합 컨트롤러.
+/// 6종의 적 봇 AI 통합 컨트롤러.
 ///  - Scout         : 정찰 및 근접 추적/근접 공격
 ///  - Sniper        : 거리 유지 및 조준 레이저 사격
 ///  - Drone         : 공중 자유 순찰, 스캔 인식, 고속 돌진/접촉 공격
 ///  - SprintBot     : 탐색(walk) → 인식(scan) → 돌진(run) → 벽 근처/플레이어를 지나치면 정지(stop)
 ///  - FencingBot    : 접근 후 칼을 내밀며 돌진
+///  - HammerBot     : 걷기와 대기를 반복하다 근거리에서 망치를 내려침
 /// </summary>
 [RequireComponent(typeof(Health), typeof(Collider2D))]
 public partial class BotAI : MonoBehaviour
@@ -18,7 +19,8 @@ public partial class BotAI : MonoBehaviour
         Sniper = 1,
         Drone = 2,
         SprintBot = 3,
-        FencingBot = 6 // Serialized prefab value.
+        FencingBot = 6, // Serialized prefab value.
+        HammerBot = 7
     }
 
     public enum DroneState { Free, Recognizing, Aggro }
@@ -47,7 +49,7 @@ public partial class BotAI : MonoBehaviour
     [Tooltip("플레이어 발견 후 공격 상태로 전환되기까지의 인식 시간(초)")]
     [SerializeField, Min(0f)] private float recognitionDelay = 0.35f;
 
-    [Header("Scout / Fencing Damage")]
+    [Header("Ground Melee Damage")]
     [SerializeField, Min(1)] private int meleeDamage = 1;
     [SerializeField, Min(0.05f)] private float meleeCooldown = 1.0f;
     [SerializeField] private Vector2 meleeKnockback = new Vector2(3f, 1.5f);
@@ -197,7 +199,7 @@ public partial class BotAI : MonoBehaviour
         bool faceRight = direction >= 0;
         bool spriteFacesLeft = (type == BotType.Sniper && sniperSpriteFacesLeft)
                             || (type == BotType.SprintBot && sprintSpriteFacesLeft)
-                            || type == BotType.Scout || type == BotType.FencingBot;
+                            || type == BotType.Scout || type == BotType.FencingBot || type == BotType.HammerBot;
         spriteRenderer.flipX = spriteFacesLeft ? faceRight : !faceRight;
     }
 
@@ -267,6 +269,12 @@ public partial class BotAI : MonoBehaviour
         if (type == BotType.FencingBot)
         {
             UpdateFencing();
+            return;
+        }
+
+        if (type == BotType.HammerBot)
+        {
+            UpdateHammer();
             return;
         }
 
@@ -816,7 +824,7 @@ public partial class BotAI : MonoBehaviour
 
     private void TryBodyContactAttack(Collider2D other)
     {
-        if (dead || other == null || type == BotType.FencingBot) return;
+        if (dead || other == null || type == BotType.FencingBot || type == BotType.HammerBot) return;
 
         bool scoutContact = type == BotType.Scout;
         if (scoutContact && (actionState != ActionState.Active || attackTimer > 0f ||
@@ -830,6 +838,12 @@ public partial class BotAI : MonoBehaviour
 
     private void OnDamaged(DamageInfo info)
     {
+        if (type == BotType.HammerBot)
+        {
+            EnterHammerPose(HammerPose.Hit);
+            return;
+        }
+
         if (type == BotType.Scout || type == BotType.FencingBot)
         {
             OnGroundBotDamaged();
@@ -908,6 +922,11 @@ public partial class BotAI : MonoBehaviour
                 Gizmos.color = new Color(1f, 0.25f, 0.2f, 0.85f);
                 Gizmos.DrawWireCube(FencingStrikeCenter(dir, fencingLungeDistance),
                     fencingStrikeSize + Vector2.right * fencingLungeDistance);
+                break;
+
+            case BotType.HammerBot:
+                Gizmos.color = new Color(1f, 0.25f, 0.2f, 0.85f);
+                Gizmos.DrawWireCube(HammerStrikeCenter(dir), hammerStrikeSize);
                 break;
 
             case BotType.Sniper:

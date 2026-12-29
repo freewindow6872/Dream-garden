@@ -1,0 +1,220 @@
+fileFormatVersion: 2
+guid: 31e990703e224dc0862a3a6e6f984166
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300200
+    second: hammer_bot_ready_0
+  - first:
+      213: 21300202
+    second: hammer_bot_ready_1
+  - first:
+      213: 21300204
+    second: hammer_bot_ready_2
+  - first:
+      213: 21300206
+    second: hammer_bot_ready_3
+  - first:
+      213: 21300208
+    second: hammer_bot_ready_4
+  - first:
+      213: 21300210
+    second: hammer_bot_ready_5
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  textureFormat: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 480
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hammer_bot_ready_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca15c16779f749aba70d941a6cca58f4
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_ready_1
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109cfdaa45014984abcf0daa21a75922
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_ready_2
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a3d3c98fcf400f8d96b47c728c27a2
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_ready_3
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b25c8c5eb34e669c70c10053e65c98
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_ready_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc93d8197a84043abcf5c225cb8d32a
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_ready_5
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d54cf92580647d69a36a0890dcabe73
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      hammer_bot_ready_0: 21300200
+      hammer_bot_ready_1: 21300202
+      hammer_bot_ready_2: 21300204
+      hammer_bot_ready_3: 21300206
+      hammer_bot_ready_4: 21300208
+      hammer_bot_ready_5: 21300210

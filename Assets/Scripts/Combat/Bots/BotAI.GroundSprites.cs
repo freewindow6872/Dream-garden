@@ -22,7 +22,7 @@ public partial class BotAI
 
     private static Sprite[][] scoutFrames;
     private static Sprite[][] fencingFrames;
-    private readonly Collider2D[] fencingHitResults = new Collider2D[8];
+    private readonly Collider2D[] meleeHits = new Collider2D[8];
     private FencingPose fencingPose;
     private bool fencingRecovering;
     private bool fencingHitLanded;
@@ -45,6 +45,12 @@ public partial class BotAI
                 fencingFrames = LoadGroundBotFrames("fencing_bot_", "idel", "sword_up", "walk",
                     "sword_down_sprite", "ready", "attack", "hit");
             ShowGroundBotFrame(fencingFrames[(int)FencingPose.Idle], 0f, 8f);
+        }
+        else if (type == BotType.HammerBot)
+        {
+            if (hammerFrames == null)
+                hammerFrames = LoadGroundBotFrames("hammer_bot_", "walk", "idle", "ready", "attack", "hit");
+            EnterHammerPose(HammerPose.Walk);
         }
     }
 
@@ -235,21 +241,24 @@ public partial class BotAI
     // Positive reach checks the route before committing. Negative reach sweeps the distance just travelled.
     private bool FencingBladeTouchesPlayer(int strikeDirection, float reach)
     {
-        if (player == null || playerCollider == null) return false;
-
         Vector2 center = FencingStrikeCenter(strikeDirection, reach);
         Vector2 size = fencingStrikeSize + Vector2.right * Mathf.Abs(reach);
+        float hiltX = center.x - (fencingStrikeOffset.x + Mathf.Abs(reach) * 0.5f) * strikeDirection;
+        return GroundStrikeTouchesPlayer(new Vector2(hiltX, center.y), center, size);
+    }
+
+    private bool GroundStrikeTouchesPlayer(Vector2 origin, Vector2 center, Vector2 size)
+    {
+        if (player == null || playerCollider == null) return false;
+
         var filter = new ContactFilter2D { useTriggers = false };
         filter.SetLayerMask(1 << playerCollider.gameObject.layer);
-        int count = Physics2D.OverlapBox(center, size, 0f, filter, fencingHitResults);
+        int count = Physics2D.OverlapBox(center, size, 0f, filter, meleeHits);
         for (int i = 0; i < count; i++)
         {
-            if (fencingHitResults[i] != playerCollider) continue;
-
-            float hiltX = center.x - (fencingStrikeOffset.x + Mathf.Abs(reach) * 0.5f) * strikeDirection;
-            Vector2 hilt = new Vector2(hiltX, center.y);
-            Vector2 target = playerCollider.ClosestPoint(hilt);
-            return !Physics2D.Linecast(hilt, target, GameLayers.GroundMaskValue);
+            if (meleeHits[i] != playerCollider) continue;
+            Vector2 target = playerCollider.ClosestPoint(origin);
+            return !Physics2D.Linecast(origin, target, GameLayers.GroundMaskValue);
         }
 
         return false;

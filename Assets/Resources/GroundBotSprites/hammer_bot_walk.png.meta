@@ -1,0 +1,272 @@
+fileFormatVersion: 2
+guid: 38dc67c46b9d4ef5a8677430bfaf48ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300200
+    second: hammer_bot_walk_0
+  - first:
+      213: 21300202
+    second: hammer_bot_walk_1
+  - first:
+      213: 21300204
+    second: hammer_bot_walk_2
+  - first:
+      213: 21300206
+    second: hammer_bot_walk_3
+  - first:
+      213: 21300208
+    second: hammer_bot_walk_4
+  - first:
+      213: 21300210
+    second: hammer_bot_walk_5
+  - first:
+      213: 21300212
+    second: hammer_bot_walk_6
+  - first:
+      213: 21300214
+    second: hammer_bot_walk_7
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  textureFormat: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 480
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hammer_bot_walk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0567a304be2147ad95e788426c32f4ce
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_walk_1
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f17c92722a48778f976749693af55d
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_walk_2
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76385d14c2c643148dd8c82209da1932
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_walk_3
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 1608
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb5eaeada9a435091eae6efa9613770
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_walk_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1051211a1ece4e768d7ea65e6078f80a
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4a317003cb48f2845183fea727e616
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_walk_6
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58feb4c44881456985f1b2fa4b2fabd9
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer_bot_walk_7
+      rect:
+        serializedVersion: 2
+        x: 4932
+        y: 0
+        width: 1644
+        height: 1608
+      alignment: 9
+      pivot: {x: 0.547445255, y: 0.300995025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4351006ade48f18c6faeb12a050cf4
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      hammer_bot_walk_0: 21300200
+      hammer_bot_walk_1: 21300202
+      hammer_bot_walk_2: 21300204
+      hammer_bot_walk_3: 21300206
+      hammer_bot_walk_4: 21300208
+      hammer_bot_walk_5: 21300210
+      hammer_bot_walk_6: 21300212
+      hammer_bot_walk_7: 21300214
